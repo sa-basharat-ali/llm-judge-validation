@@ -1,0 +1,169 @@
+{
+  "true_rate": 0.75875,
+  "judge_rate": 0.81075,
+  "human_estimand": 0.7380500000000001,
+  "estimators": [
+    {
+      "estimator": "judge only",
+      "mean": 0.81075,
+      "bias": 0.051999999999999935,
+      "rmse": 0.051999999999999935,
+      "half_width": 0.008583502218143763,
+      "coverage": 0.0
+    },
+    {
+      "estimator": "human sample only",
+      "mean": 0.74053,
+      "bias": -0.018220000000000014,
+      "rmse": 0.03262587163586595,
+      "half_width": 0.054201577477354324,
+      "coverage": 0.9225
+    },
+    {
+      "estimator": "corrected",
+      "mean": 0.74103,
+      "bias": -0.01772000000000007,
+      "rmse": 0.028903978964841516,
+      "half_width": 0.046352320896382145,
+      "coverage": 0.895
+    },
+    {
+      "estimator": "corrected, stratified",
+      "mean": 0.7408588415250988,
+      "bias": -0.017891158474901192,
+      "rmse": 0.028918606314196897,
+      "half_width": 0.04575547965678018,
+      "coverage": 0.885
+    }
+  ],
+  "judge_sweep": [
+    {
+      "fp_polite": 0.62,
+      "judge_rate": 0.81075,
+      "disagreement": 0.14186666666666667,
+      "human_half": 0.054197916917674824,
+      "corrected_half": 0.04570600176715883,
+      "ratio": 0.8433165768452876
+    },
+    {
+      "fp_polite": 0.45,
+      "judge_rate": 0.78875,
+      "disagreement": 0.12248,
+      "human_half": 0.054197916917674824,
+      "corrected_half": 0.04325346136641694,
+      "ratio": 0.798065014788627
+    },
+    {
+      "fp_polite": 0.3,
+      "judge_rate": 0.7675,
+      "disagreement": 0.10250666666666666,
+      "human_half": 0.054197916917674824,
+      "corrected_half": 0.040134162225114546,
+      "ratio": 0.7405111581332039
+    },
+    {
+      "fp_polite": 0.18,
+      "judge_rate": 0.756625,
+      "disagreement": 0.09293333333333334,
+      "human_half": 0.054197916917674824,
+      "corrected_half": 0.03852074862615268,
+      "ratio": 0.7107422354380273
+    },
+    {
+      "fp_polite": 0.08,
+      "judge_rate": 0.744375,
+      "disagreement": 0.08146666666666667,
+      "human_half": 0.054197916917674824,
+      "corrected_half": 0.03631378459950932,
+      "ratio": 0.6700217769378292
+    }
+  ],
+  "label_curve": [
+    {
+      "n": 50,
+      "human_half": 0.11860919742529617,
+      "corrected_half": 0.09604266458203715,
+      "human_rmse": 0.060087956363983626,
+      "corrected_rmse": 0.05409424176899614
+    },
+    {
+      "n": 100,
+      "human_half": 0.08522967374910911,
+      "corrected_half": 0.07205167633654302,
+      "human_rmse": 0.04628242106891127,
+      "corrected_rmse": 0.041388177134810446
+    },
+    {
+      "n": 250,
+      "human_half": 0.05411158162762866,
+      "corrected_half": 0.04568114845307484,
+      "human_rmse": 0.0325575260116613,
+      "corrected_rmse": 0.029793496904565078
+    },
+    {
+      "n": 500,
+      "human_half": 0.03848797669877679,
+      "corrected_half": 0.03310491555257009,
+      "human_rmse": 0.028308700076125053,
+      "corrected_rmse": 0.026110031168761885
+    },
+    {
+      "n": 1000,
+      "human_half": 0.027250435378492085,
+      "corrected_half": 0.024209476494579003,
+      "human_rmse": 0.024085265205100032,
+      "corrected_rmse": 0.023367978113959565
+    },
+    {
+      "n": 2000,
+      "human_half": 0.019277232705149278,
+      "corrected_half": 0.018140391167567646,
+      "human_rmse": 0.02274247128172312,
+      "corrected_rmse": 0.02163688509938204
+    }
+  ],
+  "segment_bias": [
+    {
+      "intent": "billing_dispute",
+      "n": 1121,
+      "judge": 0.7297056199821588,
+      "true": 0.5361284567350579,
+      "bias": 0.19357716324710084
+    },
+    {
+      "intent": "tech_troubleshoot",
+      "n": 1221,
+      "judge": 0.7371007371007371,
+      "true": 0.6347256347256347,
+      "bias": 0.10237510237510239
+    },
+    {
+      "intent": "return_refund",
+      "n": 1336,
+      "judge": 0.7836826347305389,
+      "true": 0.7170658682634731,
+      "bias": 0.06661676646706582
+    },
+    {
+      "intent": "cancel_subscription",
+      "n": 947,
+      "judge": 0.8352692713833157,
+      "true": 0.8004223864836325,
+      "bias": 0.03484688489968324
+    },
+    {
+      "intent": "account_access",
+      "n": 1449,
+      "judge": 0.8343685300207039,
+      "true": 0.8371290545203589,
+      "bias": -0.002760524499655026
+    },
+    {
+      "intent": "shipping_status",
+      "n": 1926,
+      "judge": 0.8935617860851506,
+      "true": 0.9164070612668743,
+      "bias": -0.022845275181723745
+    }
+  ]
+}
