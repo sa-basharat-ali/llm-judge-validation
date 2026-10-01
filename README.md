@@ -140,7 +140,7 @@ bias variance spends it where the uncertainty is.
 ## Where this comes from
 
 I have built the same class of thing on the risk side rather than the agent side: fraud
-detection and merchant churn models at Geidea, Saudi Arabia's largest fintech, across
+detection and merchant churn models at Geidea, Saudi Arabia's largest payments processor, across
 40,000+ merchants and over a million transactions a day.
 
 The lesson that transferred is that the expensive failure is almost never the model. It is
